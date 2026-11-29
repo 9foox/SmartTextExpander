@@ -1,0 +1,47 @@
+<Window x:Class="SmartTextExpander.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Smart Text Expander" Icon="pack://application:,,,/SmartTextExpander;component/Assets/SmartTextExpander.png" Width="1200" Height="760" MinWidth="920" MinHeight="600"
+        WindowStartupLocation="CenterScreen" FontFamily="Cairo, Segoe UI" FlowDirection="RightToLeft"
+        Background="{DynamicResource SteBg}" Foreground="{DynamicResource SteText}">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="240"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Background="{DynamicResource SteSurface}" BorderBrush="{DynamicResource SteBorder}" BorderThickness="1,0,0,0">
+            <Grid>
+                <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                <StackPanel Margin="18,20,18,14">
+                    <TextBlock Text="Smart Text Expander" FontSize="17" FontWeight="Bold" FlowDirection="LeftToRight" HorizontalAlignment="Right"/>
+                    <TextBlock Text="اكتب أقل، أنجز أكثر." Style="{StaticResource MutedText}" Margin="0,2,0,0"/>
+                </StackPanel>
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <RadioButton Uid="dashboard" Content="لوحة التحكم" Tag="&#xE80F;" Style="{StaticResource NavButton}" IsChecked="True" Checked="Nav_Checked"/>
+                        <RadioButton Uid="snippets" Content="جميع الاختصارات" Tag="&#xE8FD;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <Button Content="+  إضافة اختصار" Margin="12,6,12,6" Style="{StaticResource PrimaryButton}" Click="AddSnippet_Click"/>
+                        <RadioButton Uid="groups" Content="المجموعات والتصنيفات" Tag="&#xE8B7;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <RadioButton Uid="favorites" Content="المفضلة" Tag="&#xE734;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <RadioButton Uid="usage" Content="سجل الاستخدام" Tag="&#xE9D2;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <RadioButton Uid="backup" Content="النسخ الاحتياطي" Tag="&#xE74E;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <RadioButton Uid="settings" Content="الإعدادات" Tag="&#xE713;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                        <RadioButton Uid="about" Content="حول البرنامج" Tag="&#xE946;" Style="{StaticResource NavButton}" Checked="Nav_Checked"/>
+                    </StackPanel>
+                </ScrollViewer>
+                <StackPanel Grid.Row="2" Margin="12,8,12,16">
+                    <Button x:Name="EngineButton" Style="{StaticResource GhostButton}" Margin="0,0,0,8" Click="Engine_Click" HorizontalContentAlignment="Stretch">
+                        <StackPanel Orientation="Horizontal">
+                            <Ellipse x:Name="EngineDot" Width="10" Height="10" Margin="0,0,0,0" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="EngineLabel" Margin="10,0,0,0"/>
+                        </StackPanel>
+                    </Button>
+                    <Button Content="خروج كامل" Style="{StaticResource GhostButton}" Margin="0" Click="Exit_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <ContentControl x:Name="Host" Grid.Column="1" Margin="28,22,28,18"/>
+    </Grid>
+</Window>

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>SmartTextExpander.Desktop</RootNamespace>
+    <AssemblyName>SmartTextExpander</AssemblyName>
+    <ApplicationIcon>..\..\Assets\SmartTextExpander.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <Product>Smart Text Expander</Product>
+    <Company>Mohannad Emad Al-Kubaisi</Company>
+    <Copyright>© جميع الحقوق محفوظة للمهندس مهند عماد الكبيسي</Copyright>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\SmartTextExpander.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SmartTextExpander.Core/SmartTextExpander.Core.csproj" />
+    <ProjectReference Include="../SmartTextExpander.Engine/SmartTextExpander.Engine.csproj" />
+  </ItemGroup>
+</Project>

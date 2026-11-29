@@ -1,0 +1,33 @@
+﻿# Build outputs
+artifacts/
+**/bin/
+**/obj/
+.vs/
+.idea/
+
+# User files
+*.user
+*.suo
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Secrets and certificates
+.env
+.env.*
+secrets.json
+*.pfx
+*.p12
+*.key
+
+# Operating system
+Thumbs.db
+.DS_Store

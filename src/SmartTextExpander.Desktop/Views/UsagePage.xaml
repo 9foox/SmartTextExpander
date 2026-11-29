@@ -1,0 +1,48 @@
+<UserControl x:Class="SmartTextExpander.Desktop.Views.UsagePage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <TextBlock Text="سجل الاستخدام والإحصائيات" Style="{StaticResource PageTitle}"/>
+            <TextBlock Text="يُسجَّل فقط عدد مرات استخدام اختصاراتك المسجلة. لا يُسجَّل أي محتوى كتابة عام." Style="{StaticResource PageSubtitle}"/>
+
+            <UniformGrid Columns="3" Margin="-6,0,-6,0">
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="إجمالي مرات الاستخدام" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="UsesText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="الوقت المُوفَّر (تقدير)" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="SavedText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="جمع الإحصائيات" Style="{StaticResource MutedText}"/>
+                    <CheckBox x:Name="StatsCheck" Content="مفعّل" Margin="0,10,0,0" Click="Stats_Click"/></StackPanel></Border>
+            </UniformGrid>
+
+            <Grid Margin="0,12,0,0">
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                <Border Style="{StaticResource Card}"><StackPanel>
+                    <TextBlock Text="آخر 14 يوماً" Style="{StaticResource SectionTitle}"/>
+                    <StackPanel x:Name="DailyChart" Orientation="Horizontal" FlowDirection="LeftToRight" Height="170"/>
+                </StackPanel></Border>
+                <Border Grid.Column="2" Style="{StaticResource Card}"><StackPanel>
+                    <TextBlock Text="آخر 6 أشهر" Style="{StaticResource SectionTitle}"/>
+                    <StackPanel x:Name="MonthlyChart" Orientation="Horizontal" FlowDirection="LeftToRight" Height="170"/>
+                </StackPanel></Border>
+            </Grid>
+
+            <Grid Margin="0,12,0,0">
+                <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="12"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                <Border Style="{StaticResource Card}"><StackPanel>
+                    <TextBlock Text="الأكثر استخداماً" Style="{StaticResource SectionTitle}"/>
+                    <StackPanel x:Name="TopPanel"/>
+                </StackPanel></Border>
+                <Border Grid.Column="2" Style="{StaticResource Card}"><StackPanel>
+                    <TextBlock Text="آخر الاختصارات المستخدمة" Style="{StaticResource SectionTitle}"/>
+                    <StackPanel x:Name="RecentPanel"/>
+                </StackPanel></Border>
+            </Grid>
+
+            <Button Content="مسح جميع الإحصائيات" Style="{StaticResource DangerButton}" Margin="0,16,0,8" HorizontalAlignment="Right" Click="Clear_Click"/>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

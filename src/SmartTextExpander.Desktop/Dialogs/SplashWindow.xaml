@@ -1,0 +1,24 @@
+<Window x:Class="SmartTextExpander.Desktop.Dialogs.SplashWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False" Topmost="True"
+        WindowStartupLocation="CenterScreen" Width="480" Height="290"
+        FontFamily="Cairo, Segoe UI" FlowDirection="RightToLeft">
+    <Border CornerRadius="0">
+        <Border.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#1E4FD8" Offset="0"/>
+                <GradientStop Color="#5B3FD6" Offset="1"/>
+            </LinearGradientBrush>
+        </Border.Background>
+        <Grid Margin="30">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="&#xE8D2;" FontFamily="Segoe MDL2 Assets" FontSize="46" Foreground="White" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="NameText" FontSize="30" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center" Margin="0,8,0,0" FlowDirection="LeftToRight"/>
+                <TextBlock x:Name="SloganText" FontSize="17" Foreground="#E6ECFF" HorizontalAlignment="Center" Margin="0,6,0,0"/>
+                <ProgressBar IsIndeterminate="True" Height="4" Width="220" Margin="0,24,0,0" Foreground="White" Background="#55FFFFFF" BorderThickness="0"/>
+            </StackPanel>
+            <TextBlock x:Name="DevText" FontSize="12" Foreground="#CFD9FF" VerticalAlignment="Bottom" HorizontalAlignment="Center"/>
+        </Grid>
+    </Border>
+</Window>

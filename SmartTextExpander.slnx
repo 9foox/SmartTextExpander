@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="src/SmartTextExpander.Core/SmartTextExpander.Core.csproj" />
+  <Project Path="src/SmartTextExpander.Engine/SmartTextExpander.Engine.csproj" />
+  <Project Path="src/SmartTextExpander.Desktop/SmartTextExpander.Desktop.csproj" />
+</Solution>
+

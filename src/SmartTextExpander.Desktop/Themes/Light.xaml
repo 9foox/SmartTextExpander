@@ -1,0 +1,17 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="SteBg" Color="#F3F5F9"/>
+    <SolidColorBrush x:Key="SteSurface" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SteSurface2" Color="#EBEFF5"/>
+    <SolidColorBrush x:Key="SteBorder" Color="#DCE1EA"/>
+    <SolidColorBrush x:Key="SteText" Color="#1B2430"/>
+    <SolidColorBrush x:Key="SteMuted" Color="#6B7685"/>
+    <SolidColorBrush x:Key="SteAccent" Color="#2F6FED"/>
+    <SolidColorBrush x:Key="SteAccentFg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SteDanger" Color="#D64545"/>
+    <SolidColorBrush x:Key="SteSuccess" Color="#1F9D61"/>
+
+    <SolidColorBrush x:Key="SteInputBg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="SteInputText" Color="#1B2430"/>
+    <SolidColorBrush x:Key="SteSelection" Color="#CFE0FF"/>
+</ResourceDictionary>

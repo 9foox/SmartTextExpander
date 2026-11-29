@@ -1,0 +1,45 @@
+<UserControl x:Class="SmartTextExpander.Desktop.Views.DashboardPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <TextBlock Text="لوحة التحكم" Style="{StaticResource PageTitle}"/>
+            <TextBlock Text="ملخص حالة البرنامج" Style="{StaticResource PageSubtitle}"/>
+
+            <UniformGrid Columns="3" Margin="-6,0,-6,0">
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="إجمالي الاختصارات" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="TotalText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="الاختصارات المفعّلة" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="EnabledText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="عدد المجموعات" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="GroupsText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="مرات استخدام الاختصارات" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="UsesText" Style="{StaticResource StatValue}"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="حالة محرك الاستبدال" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="EngineText" Style="{StaticResource StatValue}" FontSize="22" Margin="0,8,0,0"/></StackPanel></Border>
+                <Border Style="{StaticResource Card}" Margin="6"><StackPanel>
+                    <TextBlock Text="التشغيل مع Windows" Style="{StaticResource MutedText}"/>
+                    <TextBlock x:Name="StartupText" Style="{StaticResource StatValue}" FontSize="22" Margin="0,8,0,0"/></StackPanel></Border>
+            </UniformGrid>
+
+            <WrapPanel Margin="0,14,0,18">
+                <Button Content="+  إضافة اختصار" Style="{StaticResource PrimaryButton}" Click="Add_Click"/>
+                <Button Content="البحث عن اختصار" Style="{StaticResource GhostButton}" Click="Search_Click"/>
+                <Button Content="فتح جميع الاختصارات" Style="{StaticResource GhostButton}" Click="All_Click"/>
+                <Button x:Name="ToggleButton" Style="{StaticResource GhostButton}" Click="Toggle_Click"/>
+            </WrapPanel>
+
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="أكثر 5 اختصارات استخداماً" Style="{StaticResource SectionTitle}"/>
+                    <StackPanel x:Name="TopPanel"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
